@@ -1,0 +1,19 @@
+{
+  "exceptions": [
+    {
+      "findingId": "PUB-NSG-0002",
+      "resourceName": "nsg-prod-web / Allow-HTTP-Any",
+      "category": "Risky NSG Rule",
+      "reason": "Intentional HTTP->HTTPS redirect behind Front Door",
+      "owner": "platform-netops@contoso.com",
+      "expiresOn": "2027-06-30"
+    },
+    {
+      "resourceId": "/subscriptions/11111111-aaaa-4444-bbbb-000000000001/resourceGroups/rg-prod-web/providers/Microsoft.Storage/storageAccounts/stcontosopublic01",
+      "category": "Public Container",
+      "reason": "Public static marketing assets approved by Security",
+      "owner": "web-platform@contoso.com",
+      "expiresOn": "2027-03-31"
+    }
+  ]
+}
